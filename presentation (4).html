@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>尊尚盈家II 核心功能</title>
+    <style>
+        :root {
+            --font-family-display: Arial, sans-serif;
+            --font-weight-display: 600;
+            --font-family-content: Arial, sans-serif;
+            --font-weight-content: 400;
+            --font-size-content: 16px;
+            --line-height-content: 1.4;
+        }
+
+        body.theme-light {
+            --color-bg-base: #ffffff;
+            --color-bg-elevated: #f8fafc;
+            --color-bg-surface: #f1f5f9;
+            --color-bg-muted: #e2e8f0;
+            --color-text-primary: #0f172a;
+            --color-text-secondary: #475569;
+            --color-text-muted: #64748b;
+            --color-text-accent: #0284c7;
+            --color-primary: #0284c7;
+            --color-primary-foreground: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-family-content);
+            font-weight: var(--font-weight-content);
+            font-size: var(--font-size-content);
+            line-height: var(--line-height-content);
+            overflow-x: hidden;
+        }
+
+        .slide {
+            width: 960px;
+            height: 540px;
+            margin: 0 auto 20px;
+            display: flex;
+            flex-shrink: 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .row { flex-direction: row; }
+        .col { flex-direction: column; }
+        .center {
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .items-center { align-items: center; }
+        .items-start { align-items: flex-start; }
+        .fill-width { flex: 1; }
+        .fill-height { flex: 1; display: flex; flex-direction: column; }
+
+        .gap-sm { gap: 0.5rem; }
+        .gap-md { gap: 1rem; }
+        .gap-lg { gap: 1.5rem; }
+        .gap-xl { gap: 2rem; }
+        .gap-2xl { gap: 3rem; }
+
+        .p-4 { padding: 1rem; }
+        .p-6 { padding: 1.5rem; }
+        .p-8 { padding: 2rem; }
+        .p-12 { padding: 3rem; }
+        .p-16 { padding: 4rem; }
+
+        .mb-2 { margin-bottom: 0.5rem; }
+        .mb-4 { margin-bottom: 1rem; }
+        .mb-6 { margin-bottom: 1.5rem; }
+        .mb-8 { margin-bottom: 2rem; }
+
+        .mt-2 { margin-top: 0.5rem; }
+        .mt-4 { margin-top: 1rem; }
+        .mt-6 { margin-top: 1.5rem; }
+        .mt-8 { margin-top: 2rem; }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-family-display);
+            font-weight: var(--font-weight-display);
+            line-height: 1.2;
+            margin: 0;
+        }
+
+        h1 { font-size: 3rem; }
+        h2 { font-size: 2.25rem; }
+        h3 { font-size: 1.75rem; }
+        h4 { font-size: 1.5rem; }
+
+        .text-6xl { font-size: 3.75rem; }
+        .text-5xl { font-size: 3rem; }
+        .text-4xl { font-size: 2.25rem; }
+        .text-3xl { font-size: 1.875rem; }
+        .text-2xl { font-size: 1.5rem; }
+        .text-xl { font-size: 1.25rem; }
+        .text-lg { font-size: 1.125rem; }
+        .text-base { font-size: 1rem; }
+
+        .font-bold { font-weight: 700; }
+        .font-semibold { font-weight: 600; }
+        .font-medium { font-weight: 500; }
+        .font-normal { font-weight: 400; }
+
+        .text-center { text-align: center; }
+        .text-left { text-align: left; }
+
+        ul, ol {
+            margin-left: 2rem;
+            line-height: 1.8;
+        }
+
+        li { margin-bottom: 0.75rem; }
+        li:last-child { margin-bottom: 0; }
+
+        .card-rect {
+            padding: 1.5rem;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body class="theme-light">
+
+    <!-- Slide 1: Title Slide -->
+    <section class="slide p-16 col center" style="background-color: #0284c7; color: #ffffff;">
+        <h1 class="text-6xl mb-4" style="color: #ffffff;">尊尚盈家 II</h1>
+        <p class="text-2xl" style="color: #ffffff;">四大核心功能</p>
+        <p class="text-lg mt-8" style="color: #ffffff;">信託級財富管理方案</p>
+    </section>
+
+    <!-- Slide 2: Overview -->
+    <section class="slide p-16 col" style="background-color: #ffffff; color: #0f172a;">
+        <h2 class="mb-8 text-center" style="color: #0284c7;">精準財富分配，為每一分資金指定用途</h2>
+        <p class="text-center mb-8" style="color: #475569; font-size: 1.1rem;">以信託級靈活性，實現精準的財富傳承與管理</p>
+        <div class="fill-height row gap-lg">
+            <div class="fill-width" style="background-color: #e8f4f8; padding: 1.5rem; border-left: 4px solid #0284c7;">
+                <p class="text-lg font-semibold" style="color: #0284c7; margin-bottom: 0.75rem;">✓ 對的人</p>
+                <p style="color: #0f172a;">讓您的財富由值得信賴的人士管理，根據其角色和權限妥善應對不同情況</p>
+            </div>
+            <div class="fill-width" style="background-color: #e8f4f8; padding: 1.5rem; border-left: 4px solid #0284c7;">
+                <p class="text-lg font-semibold" style="color: #0284c7; margin-bottom: 0.75rem;">✓ 對的時間</p>
+                <p style="color: #0f172a;">精準指定財富分配時機，讓財富流動更具目的性</p>
+            </div>
+            <div class="fill-width" style="background-color: #e8f4f8; padding: 1.5rem; border-left: 4px solid #0284c7;">
+                <p class="text-lg font-semibold" style="color: #0284c7; margin-bottom: 0.75rem;">✓ 最大價值</p>
+                <p style="color: #0f172a;">成就財富永續傳承，守護世代財富的流動與永續</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 3: Feature 1 - 保單由專人持有 -->
+    <section class="slide p-16 col" style="background-color: #ffffff; color: #0f172a;">
+        <h2 class="mb-4" style="color: #0284c7;">1️⃣ 保單由專人持有</h2>
+        <p style="color: #475569; margin-bottom: 1rem; font-size: 1rem;">讓您的財富由值得信賴的人士管理，根據其角色和權限妥善應對不同情況</p>
+        <div class="fill-height row gap-lg">
+            <div class="fill-width" style="background-color: #e8f4f8; padding: 1.5rem; border-left: 4px solid #0284c7;">
+                <h4 style="color: #0284c7; margin-bottom: 0.75rem;">📋 傳承守護選項</h4>
+                <ul style="color: #0f172a; font-size: 0.95rem; line-height: 1.6;">
+                    <li>指定後備持有人，無需繁複法律程序</li>
+                    <li>平穩過渡保單權利與資金管理</li>
+                </ul>
+            </div>
+            <div class="fill-width" style="background-color: #e8f4f8; padding: 1.5rem; border-left: 4px solid #0284c7;">
+                <h4 style="color: #0284c7; margin-bottom: 0.75rem;">👤 暫託人安排</h4>
+                <ul style="color: #0f172a; font-size: 0.95rem; line-height: 1.6;">
+                    <li>代為管理保單至指定年齡</li>
+                    <li>確保財富按您規劃傳承</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 4: Feature 2 - 款項由專人處理 -->
+    <section class="slide p-16 col" style="background-color: #ffffff; color: #0f172a;">
+        <h2 class="mb-4" style="color: #0284c7;">2️⃣ 款項由專人處理</h2>
+        <p style="color: #475569; margin-bottom: 1rem; font-size: 1rem;">透過「愛關懷選項」預設指定執行人，在關鍵時刻提供緊急財務支持</p>
+        <div class="fill-height col gap-md">
+            <div style="background-color: #e8f4f8; padding: 1.5rem; border-left: 4px solid #0284c7;">
+                <p class="font-semibold" style="color: #0284c7; margin-bottom: 0.5rem;">💳 緊急提取機制</p>
+                <p style="color: #0f172a; font-size: 0.95rem;">預設指定執行人自動提取，無行為能力時提供即時資金支持</p>
+            </div>
+            <div style="background-color: #e8f4f8; padding: 1.5rem; border-left: 4px solid #0284c7;">
+                <p class="font-semibold" style="color: #0284c7; margin-bottom: 0.5rem;">🛡️ 家庭照顧</p>
+                <p style="color: #0f172a; font-size: 0.95rem;">保障您及家人在最需要的時候獲得資金支持</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 5: Feature 3 - 資金由專人管理 -->
+    <section class="slide p-16 col" style="background-color: #ffffff; color: #0f172a;">
+        <h2 class="mb-4" style="color: #0284c7;">3️⃣ 資金由專人管理</h2>
+        <p style="color: #475569; margin-bottom: 1rem; font-size: 1rem;">首日保證現金價值81%，在5年保證回本的承諾基礎上實現中長線增值</p>
+        <div class="fill-height col gap-md">
+            <div style="background-color: #e8f4f8; padding: 1.25rem; border-left: 4px solid #0284c7;">
+                <p class="font-semibold" style="color: #0284c7; margin-bottom: 0.5rem;">💎 首日價值優勢</p>
+                <p style="color: #0f172a; font-size: 0.95rem;">保單生效即享有 <strong>81%</strong> 保證現金價值，確保首日保護</p>
+            </div>
+            <div style="background-color: #e8f4f8; padding: 1.25rem; border-left: 4px solid #0284c7;">
+                <p class="font-semibold" style="color: #0284c7; margin-bottom: 0.5rem;">📈 5年保證回本</p>
+                <p style="color: #0f172a; font-size: 0.95rem;">專業投資團隊靈活配置，捕捉市場機遇實現穩定增值</p>
+            </div>
+            <div style="background-color: #e8f4f8; padding: 1.25rem; border-left: 4px solid #0284c7;">
+                <p class="font-semibold" style="color: #0284c7; margin-bottom: 0.5rem;">🌟 中長線增值</p>
+                <p style="color: #0f172a; font-size: 0.95rem;">多元資產配置，助力財富永續增值</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 6: Feature 4 - 專款專用 Part 1 -->
+    <section class="slide p-16 col" style="background-color: #ffffff; color: #0f172a;">
+        <h2 class="mb-4" style="color: #0284c7;">4️⃣ 專款專用（上）</h2>
+        <p style="color: #475569; margin-bottom: 1rem; font-size: 1rem;">透過「財富管家服務」實現精準的財富分配與傳承</p>
+        <div class="fill-height row gap-lg">
+            <div class="fill-width" style="background-color: #e8f4f8; padding: 1.5rem; border-left: 4px solid #0284c7;">
+                <h4 style="color: #0284c7; margin-bottom: 0.75rem;">⭐ 財富管家服務（市場首創）</h4>
+                <ul style="color: #0f172a; font-size: 0.95rem; line-height: 1.6;">
+                    <li>明確指定提款金額和年期</li>
+                    <li>系統化向多達3位收款人提供穩定資金流</li>
+                    <li>為特定用途精準分配資金</li>
+                </ul>
+            </div>
+            <div class="fill-width" style="background-color: #e8f4f8; padding: 1.5rem; border-left: 4px solid #0284c7;">
+                <h4 style="color: #0284c7; margin-bottom: 0.75rem;">🔀 靈活分配選項</h4>
+                <ul style="color: #0f172a; font-size: 0.95rem; line-height: 1.6;">
+                    <li>將保單一分為二，各自獨立運作</li>
+                    <li>透過不同保單選項傳承予下一代</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 7: Feature 4 - 專款專用 Part 2 -->
+    <section class="slide p-16 col" style="background-color: #ffffff; color: #0f172a;">
+        <h2 class="mb-4" style="color: #0284c7;">4️⃣ 專款專用（下）</h2>
+        <p style="color: #475569; margin-bottom: 1rem; font-size: 1rem;">透過「彈性延續選項」預先規劃，讓財富得以在最佳時機傳承</p>
+        <div class="fill-height col gap-md">
+            <div style="background-color: #e8f4f8; padding: 1.5rem; border-left: 4px solid #0284c7;">
+                <p class="font-semibold" style="color: #0284c7; margin-bottom: 0.5rem;">📋 預先規劃</p>
+                <p style="color: #0f172a; font-size: 0.95rem;">指定後備被保人 & 分配保單價值，為世代傳承奠定基礎</p>
+            </div>
+            <div style="background-color: #e8f4f8; padding: 1.5rem; border-left: 4px solid #0284c7;">
+                <p class="font-semibold" style="color: #0284c7; margin-bottom: 0.5rem;">💰 靈活支付</p>
+                <p style="color: #0f172a; font-size: 0.95rem;">一筆過給付 / 分期給付 / 混合給付 / 延遲支付，確保財富於最佳時機傳承</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 8: HNW Life Goals - Part 1 (Blue Theme) -->
+    <section class="slide p-16 col" style="background-color: #ffffff; color: #0f172a;">
+        <h2 class="mb-2 text-center" style="color: #0284c7; font-size: 1.6rem;">高淨值人士財富相關人生目標</h2>
+        <p class="text-center mb-6" style="color: #475569; font-size: 0.9rem;">占受訪者的百分比 • 深信守護家庭及傳承財富予下一代，是必須做到或期望實現的目標</p>
+        <div class="fill-height row gap-lg" style="align-items: center; justify-content: space-around;">
+            <div style="text-align: center; flex: 0 0 22%;">
+                <div style="background: conic-gradient(#0284c7 0deg 297.6deg, #e8f4f8 297.6deg 360deg); width: 100px; height: 100px; border-radius: 50%; margin: 0 auto 0.75rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(2, 132, 199, 0.2);">
+                    <div style="background-color: #ffffff; width: 84px; height: 84px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <span style="font-size: 1.5rem; font-weight: bold; color: #0284c7;">56%</span>
+                    </div>
+                </div>
+                <p style="color: #0f172a; font-weight: bold; margin-bottom: 0.25rem; font-size: 0.95rem;">確保伴侶或家人</p>
+                <p style="color: #475569; font-size: 0.85rem;">得到妥善照顧</p>
+            </div>
+            <div style="text-align: center; flex: 0 0 22%;">
+                <div style="background: conic-gradient(#0284c7 0deg 290.4deg, #e8f4f8 290.4deg 360deg); width: 100px; height: 100px; border-radius: 50%; margin: 0 auto 0.75rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(2, 132, 199, 0.2);">
+                    <div style="background-color: #ffffff; width: 84px; height: 84px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <span style="font-size: 1.5rem; font-weight: bold; color: #0284c7;">55%</span>
+                    </div>
+                </div>
+                <p style="color: #0f172a; font-weight: bold; margin-bottom: 0.25rem; font-size: 0.95rem;">必須做到的</p>
+                <p style="color: #475569; font-size: 0.85rem;">財富傳承予下一代</p>
+            </div>
+            <div style="text-align: center; flex: 0 0 22%;">
+                <div style="background: conic-gradient(#0284c7 0deg 234deg, #e8f4f8 234deg 360deg); width: 100px; height: 100px; border-radius: 50%; margin: 0 auto 0.75rem; display: flex; align-items: center; justify-content: center; box-shadow: 0 2px 8px rgba(2, 132, 199, 0.2);">
+                    <div style="background-color: #ffffff; width: 84px; height: 84px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                        <span style="font-size: 1.5rem; font-weight: bold; color: #0284c7;">29%</span>
+                    </div>
+                </div>
+                <p style="color: #0f172a; font-weight: bold; margin-bottom: 0.25rem; font-size: 0.95rem;">已實現的</p>
+                <p style="color: #475569; font-size: 0.85rem;">定向財富流動</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 9: HNW Key Needs - Part 2 (Blue Theme) -->
+    <section class="slide p-16 col" style="background-color: #ffffff; color: #0f172a;">
+        <h2 class="mb-6 text-center" style="color: #0284c7; font-size: 1.6rem;">「尊尚盈家II」的高淨值訴求對標</h2>
+        <div class="fill-height col gap-md" style="justify-content: center;">
+            <div style="background: linear-gradient(90deg, #0284c7 0%, #0284c7 60%, #e8f4f8 60%, #e8f4f8 100%); padding: 1rem 1.25rem; border-radius: 6px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.1);">
+                <p style="color: #ffffff; font-weight: 600; flex: 0 0 60%; font-size: 0.95rem;">保值與安全</p>
+                <p style="color: #0284c7; font-weight: bold; font-size: 1.3rem; flex: 0 0 40%; text-align: right; background-color: rgba(255, 255, 255, 0.9); padding: 0.4rem 0.8rem; border-radius: 4px;">60%</p>
+            </div>
+            <div style="background: linear-gradient(90deg, #0284c7 0%, #0284c7 80%, #e8f4f8 80%, #e8f4f8 100%); padding: 1rem 1.25rem; border-radius: 6px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.1);">
+                <p style="color: #ffffff; font-weight: 600; flex: 0 0 80%; font-size: 0.95rem;">財富傳承</p>
+                <p style="color: #0284c7; font-weight: bold; font-size: 1.3rem; flex: 0 0 20%; text-align: right; background-color: rgba(255, 255, 255, 0.9); padding: 0.4rem 0.8rem; border-radius: 4px;">80%+</p>
+            </div>
+            <div style="background: linear-gradient(90deg, #0284c7 0%, #0284c7 56%, #e8f4f8 56%, #e8f4f8 100%); padding: 1rem 1.25rem; border-radius: 6px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.1);">
+                <p style="color: #ffffff; font-weight: 600; flex: 0 0 56%; font-size: 0.95rem;">家人照顧</p>
+                <p style="color: #0284c7; font-weight: bold; font-size: 1.3rem; flex: 0 0 44%; text-align: right; background-color: rgba(255, 255, 255, 0.9); padding: 0.4rem 0.8rem; border-radius: 4px;">56%</p>
+            </div>
+            <div style="background: linear-gradient(90deg, #0284c7 0%, #0284c7 81%, #e8f4f8 81%, #e8f4f8 100%); padding: 1rem 1.25rem; border-radius: 6px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 6px rgba(2, 132, 199, 0.1);">
+                <p style="color: #ffffff; font-weight: 600; flex: 0 0 81%; font-size: 0.95rem;">首日現金價值</p>
+                <p style="color: #0284c7; font-weight: bold; font-size: 1.3rem; flex: 0 0 19%; text-align: right; background-color: rgba(255, 255, 255, 0.9); padding: 0.4rem 0.8rem; border-radius: 4px;">81%</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Slide 9: Investment Returns - Max Goal II -->
+    <section class="slide p-16 col" style="background-color: #ffffff; color: #0f172a;">
+        <h2 class="mb-4" style="color: #0284c7;">📊 Max Goal II 投資回報預測</h2>
+        <p style="color: #475569; margin-bottom: 1rem; font-size: 0.95rem;">初始投資1,200,000 HKD｜預期年回報率(IRR)</p>
+        <div class="fill-height" style="overflow-y: auto;">
+            <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+                <thead>
+                    <tr style="background-color: #0284c7; color: #ffffff;">
+                        <th style="padding: 0.75rem; text-align: left; border: 1px solid #e2e8f0;">持有年期</th>
+                        <th style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">年化IRR</th>
+                        <th style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">預計保單價值</th>
+                        <th style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">凈增值</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="background-color: #f1f5f9;">
+                        <td style="padding: 0.75rem; border: 1px solid #e2e8f0;"><strong>5年</strong></td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">2.88%</td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">約163萬</td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;"><strong style="color: #0284c7;">+43萬(11.9%)</strong></td>
+                    </tr>
+                    <tr style="background-color: #ffffff;">
+                        <td style="padding: 0.75rem; border: 1px solid #e2e8f0;"><strong>10年</strong></td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">4.45%</td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">約223萬</td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;"><strong style="color: #0284c7;">+79萬(55%)</strong></td>
+                    </tr>
+                    <tr style="background-color: #f1f5f9;">
+                        <td style="padding: 0.75rem; border: 1px solid #e2e8f0;"><strong>15年</strong></td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">5.05%</td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">約301萬</td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;"><strong style="color: #0284c7;">+157萬(109%)</strong></td>
+                    </tr>
+                    <tr style="background-color: #ffffff;">
+                        <td style="padding: 0.75rem; border: 1px solid #e2e8f0;"><strong>20年</strong></td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">5.51%</td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">約420萬</td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;"><strong style="color: #0284c7;">+276萬(192%)</strong></td>
+                    </tr>
+                    <tr style="background-color: #f1f5f9;">
+                        <td style="padding: 0.75rem; border: 1px solid #e2e8f0;"><strong>25年</strong></td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">5.66%</td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">約564萬</td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;"><strong style="color: #0284c7;">+420萬(296%)</strong></td>
+                    </tr>
+                    <tr style="background-color: #ffffff;">
+                        <td style="padding: 0.75rem; border: 1px solid #e2e8f0;"><strong>30年</strong></td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">5.82%</td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;">約785萬</td>
+                        <td style="padding: 0.75rem; text-align: center; border: 1px solid #e2e8f0;"><strong style="color: #0284c7;">+641萬(445%)</strong></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p style="color: #94a3b8; font-size: 0.85rem; margin-top: 1rem;">💡 提示：長期持有受惠於複利效應，30年後投資可增長超過4倍</p>
+    </section>
+
+    <!-- Slide 10: Insurance Coverage Details -->
+    <section class="slide p-16 col" style="background-color: #ffffff; color: #0f172a;">
+        <h2 class="mb-3" style="color: #0284c7;">🛡️ 保障計劃詳情</h2>
+        <p style="color: #475569; margin-bottom: 0.5rem; font-size: 0.9rem;">基本計劃｜保單貨幣：美金</p>
+        <div class="fill-height items-center" style="display: flex; justify-content: center; overflow: auto;">
+            <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/efa6b0ee-81d4-4d31-94d8-4c81ac2cfd96" alt="保障計劃詳情表" style="max-width: 100%; height: auto; object-fit: contain;">
+        </div>
+        <p style="color: #94a3b8; font-size: 0.8rem; margin-top: 0.3rem;">📋 表格包含全年齡段至138歲 | 完整詳情請參閱完整說明文件</p>
+    </section>
+
+    <!-- Slide 11: Call to Action -->
+    <section class="slide p-16 col center" style="background-color: #0284c7; color: #ffffff;">
+        <h2 class="text-4xl mb-4" style="color: #ffffff;">準備好開始傳承規劃？</h2>
+        <p class="text-xl mt-8" style="color: #ffffff;">尊尚盈家 II 為您的世代財富保駕護航</p>
+        <p class="text-sm mt-6" style="color: #ffffff;">即日起聯絡我們了解更多詳情</p>
+    </section>
+
+</body>
+</html>
